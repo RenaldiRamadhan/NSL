@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Feature-Specific Component: TournamentCard
+   Diletakkan di features/tournament/components karena sifatnya yg 
+   spesifik kepada entitas Turnamen, bukan komponen generic.
+   ========================================================================== */
+
+.tournament-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: var(--spacing-4);
+    border: 1px solid var(--color-border);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.tournament-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.tournament-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-3);
+}
+
+.tournament-card__title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+}
+
+.tournament-card__badge {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-1) var(--spacing-2);
+    background-color: var(--color-bg-base);
+    color: var(--color-secondary);
+    border-radius: var(--radius-full);
+}
+
+.tournament-card__body {
+    margin-bottom: var(--spacing-4);
+}
+
+.tournament-card__meta-text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.tournament-card__footer {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--spacing-3);
+    margin-top: auto;
+}

@@ -1,0 +1,24 @@
+/* ==========================================================================
+   Main CSS Entry Point
+   Ini adalah SATU-SATUNYA file CSS global yang diimpor di level root app.
+   Di sini kita meng-import arsitektur foundational.
+   ========================================================================== */
+
+/* 1. Tokens & Design Values */
+@import './_variables.css';
+
+/* 2. Resets & Normals */
+@import './_reset.css';
+
+/* 3. Global Helpers */
+@import './_utilities.css';
+
+/* ==========================================================================
+   CATATAN ARSITEKTUR KOMPONEN SEPERTI BEM / CSS MODULES:
+   
+   File CSS untuk komponen spesifik seperti Header, Modal, Button akan
+   diimpor langsung ke dalam file Javascript komponen bersangkutan (jika 
+   menggunakan React/Vue/Svelte) atau di-link secara modular.
+   
+   DILARANG menumpuk CSS spesifik halaman atau komponen di file `main.css`.
+   ========================================================================== */

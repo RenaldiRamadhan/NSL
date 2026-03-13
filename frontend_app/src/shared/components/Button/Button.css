@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Button Component CSS
+   Style komponen terlokalisasi hanya untuk Button.
+   Menggunakan naming convention BEM (.btn, .btn--primary, dll)
+   agar specificity tidak bentrok dengan CSS lain.
+   ========================================================================== */
+
+/* Base Block (Block) */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-2) var(--spacing-4);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    outline: none;
+}
+
+/* Modifiers (Primary/Secondary) */
+.btn--primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border: 1px solid var(--color-primary);
+}
+
+.btn--primary:hover {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+}
+
+.btn--danger {
+    background-color: var(--color-danger);
+    color: #FFFFFF;
+    border: 1px solid var(--color-danger);
+}
+
+.btn--outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-border);
+}
+
+.btn--outline:hover {
+    background-color: var(--color-bg-base);
+    border-color: var(--color-primary);
+}
+
+/* State Modifiers */
+.btn:disabled,
+.btn.is-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Elements (Ikon di dalam Button) */
+.btn__icon {
+    margin-right: var(--spacing-2);
+}

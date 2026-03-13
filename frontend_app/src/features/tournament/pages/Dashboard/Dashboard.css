@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Page-Specific Layout CSS: Dashboard
+   CSS ini HANYA dipakai untuk merapikan layout komponen-komponen yang 
+   ada di halaman Dashboard (Misalnya Grid turnamen, banner di atas halaman).
+   Area konten diisi oleh komponen mandiri.
+   DILARANG menempatkan color variables atau style elemen spesifik di sini.
+   ========================================================================== */
+
+.dashboard-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: var(--spacing-6);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-page__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-6);
+}
+
+/* Grid spesifik Dashboard untuk mengatur kartu Turnamen */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-6);
+    width: 100%;
+}
+
+/* Fallback state pada grid jika kosong */
+.dashboard-grid--empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    background-color: var(--color-surface);
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+@media (max-width: 768px) {
+    .dashboard-page__header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
